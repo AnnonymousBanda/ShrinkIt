@@ -2,9 +2,11 @@
 
 ShrinkIt is a Telegram bot for reducing video size before sharing.
 
-Public bot: https://t.me/nnonymous_bot
+## Public Bot:
 
-![Anonymous Bot](bot.jpg)
+<a href="https://t.me/nnonymous_bot">
+  <img src="bot.jpg" alt="Anonymous Bot" width="150" style="border-radius:150px;">
+</a>
 
 ## What This Bot Does
 
@@ -12,14 +14,14 @@ Public bot: https://t.me/nnonymous_bot
 - Resizes the video to 50% of the original dimensions.
 - Returns the reduced video back to the user.
 - Uses a simple command flow:
-	- /start to view the welcome message.
-	- /reduce to start the video reduction flow.
+  - `/start` to view the welcome message.
+  - `/reduce` to start the video reduction flow.
 
 ## Compatibility
 
-- Python version: 3.11.9 (recommended and tested target for this project)
-- Platform: Windows, macOS, or Linux
-- Runtime requirement: ffmpeg must be available (installed by `imageio-ffmpeg` for most setups used by `moviepy`)
+- **Python version:** 3.11.9 (recommended and tested target for this project)
+- **Platform:** Windows, macOS, or Linux
+- **Runtime requirement:** `ffmpeg` must be available (installed by `imageio-ffmpeg` for most setups used by `moviepy`)
 
 ## Clone And Initialization
 
@@ -32,14 +34,14 @@ cd ShrinkIt
 
 ### 2. Create and activate a virtual environment
 
-Windows (PowerShell):
+**Windows (PowerShell):**
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-macOS/Linux:
+**macOS/Linux:**
 
 ```bash
 python3 -m venv .venv
@@ -68,7 +70,7 @@ python main.py
 
 You should see:
 
-```text
+```plaintext
 The bot is live
 ```
 

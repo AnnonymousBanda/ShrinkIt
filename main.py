@@ -83,8 +83,7 @@ def compress_video(download_video_path):
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
-    bot.reply_to(message, '''Welcome to Annonymous Video Reducer Bot!
-                            I can help you reduce the size of your videos.
+    bot.reply_to(message, '''I can help you reduce the size of your videos.
                             Try beginning with /reduce''')
 
 
